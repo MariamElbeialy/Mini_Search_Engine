@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dogo | Mini Search Engine</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+      <div class="logo">
+        <span class="logo-icon">D</span>
+        <h2>Dogo</h2>
+      </div>
+
+      <div class="nav-label">Mini Search Engine</div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="badge">SMART SEARCH ENGINE</div>
+
+        <h1>
+          Discover
+          <span>Anything.</span>
+        </h1>
+
+        <!-- Search Box -->
+        <div class="search-box">
+          <span class="search-icon">⌕</span>
+
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="What are you looking for?"
+          />
+
+          <button id="searchButton">Search</button>
+
+          <button id="top5Button">Top 5</button>
+        </div>
+
+        <!-- Search Navigation -->
+        <div class="search-navigation">
+          <span class="navigation-label">Search Navigation</span>
+
+          <div class="navigation-buttons">
+            <button id="backButton" title="Previous Search">
+              ← Back
+            </button>
+
+            <button id="forwardButton" title="Next Search">
+              Forward →
+            </button>
+          </div>
+        </div>
+
+        <!-- Autocomplete Suggestions -->
+        <div id="suggestionsContainer"></div>
+
+      </section>
+
+      <!-- Search Results -->
+      <section class="results-section">
+        <div class="results-header">
+          <h2>Search Results</h2>
+
+          <span id="resultsCount">0 results</span>
+        </div>
+
+        <div id="resultsContainer">
+          <div class="empty-state">
+            <h3>Your results will appear here</h3>
+
+            <p>Start by entering a search query above.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search History -->
+      <section class="history-section">
+        <h2>Recent Searches</h2>
+
+        <div id="historyContainer">
+          <p>No recent searches yet.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>Dogo | Built by <span id="A">Ahmed Ez _ Mariam Hazem _ Mariam Elbeialy</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

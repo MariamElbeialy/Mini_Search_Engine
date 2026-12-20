@@ -1,0 +1,65 @@
+# Dogo: Mini Search Engine
+
+Dogo is a Mini Search Engine developed using Java. Its main purpose is to search through a collection of text documents and retrieve relevant information based on user queries.
+
+## 1. What is a Search Engine?
+
+A search engine is a software system that helps users find information from a collection of documents. It processes user queries, searches for matching words, and displays the most relevant results.
+
+## 2. About Dogo
+
+Dogo is designed to search through multiple text files stored in a documents folder. Each text file represents an independent document containing information about a specific topic.
+
+The system reads these documents and processes their content to make searching faster and more organized.
+
+## 3. Inverted Index
+
+Dogo uses an Inverted Index data structure to organize document information.
+
+An Inverted Index maps each word to the documents in which it appears. Instead of checking every document separately for every query, the system uses this index to locate matching documents efficiently.
+
+## 4. Text Processing
+
+Before indexing documents, Dogo processes their text.
+
+The TextProcessor converts text into lowercase letters, removes unnecessary symbols, and separates the content into individual words.
+
+This helps the system treat words consistently during searching.
+
+## 5. Search Operations
+
+Users can enter search queries containing one or more words.
+
+Dogo searches the Inverted Index to find documents that contain the query terms. It calculates a relevance score for matching documents and displays the results.
+
+Documents with higher relevance scores appear before documents with lower scores.
+
+## 6. Top 5 Search Results
+
+Dogo provides a Top 5 feature that displays the five most relevant search results.
+
+The system uses a PriorityQueue to organize results according to their scores.
+
+## 7. Search History
+
+Dogo maintains a history of previous search queries.
+
+Users can navigate through previous and next searches using Back and Forward operations. The system also supports Undo functionality.
+
+## 8. Search Suggestions
+
+Dogo provides autocomplete suggestions while users type their queries.
+
+The system checks available indexed words and displays suggestions that match the entered prefix.
+
+## 9. Technologies Used
+
+Dogo is developed using Java for the backend search functionality and HTML, CSS, and JavaScript for the frontend interface.
+
+Java data structures such as HashMap, ArrayList, and PriorityQueue are used to organize documents, index words, and rank search results.
+
+## 10. Project Goal
+
+The main goal of Dogo is to demonstrate how search engines work through document processing, indexing, query handling, and result ranking.
+
+It combines different data structures and algorithms to build a simple but functional search engine.

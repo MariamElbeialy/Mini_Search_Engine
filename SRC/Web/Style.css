@@ -1,0 +1,404 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0d1c;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   2. Navigation Bar
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #252844;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #7048ff, #318cff);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo h2 {
+    font-size: 23px;
+}
+
+.nav-label {
+    color: #a5a8c5;
+    font-size: 14px;
+}
+
+
+/* =========================
+   3. Main Container
+========================= */
+
+.main-container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* =========================
+   4. Hero Section
+========================= */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 65px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #201b4b;
+    color: #a995ff;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #8b5cf6, #3996ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #a5a8c5;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   5. Search Box
+========================= */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    max-width: 750px;
+    margin: 40px auto 20px;
+    padding: 10px;
+    background: #171a35;
+    border: 1px solid #5142a5;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.search-box:focus-within {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 20px #7048ff30;
+}
+
+.search-icon {
+    font-size: 30px;
+    padding: 0 15px;
+    color: #9b8cff;
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+    min-width: 0;
+}
+
+.search-box input::placeholder {
+    color: #8589a8;
+}
+
+.search-box button {
+    padding: 15px 28px;
+    background: linear-gradient(135deg, #7048ff, #398cff);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px #7048ff50;
+}
+
+.search-hint {
+    color: #777c9d;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   6. Search Navigation
+========================= */
+
+.search-navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 20px auto 35px;
+}
+
+.navigation-label {
+    color: #8589a8;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.navigation-buttons button {
+    min-width: 115px;
+    padding: 11px 20px;
+    background: #171a35;
+    color: #b6a8ff;
+    border: 1px solid #5142a5;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navigation-buttons button:hover {
+    background: #29204f;
+    border-color: #8b5cf6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px #7048ff30;
+}
+
+
+/* =========================
+   7. Results Section
+========================= */
+
+.results-section {
+    background: #13162d;
+    border: 1px solid #252844;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 70px;
+}
+
+.results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.results-header h2 {
+    font-size: 22px;
+}
+
+#resultsCount {
+    background: #252747;
+    color: #a995ff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 55px 15px;
+    border: 1px dashed #393d60;
+    border-radius: 15px;
+}
+
+.empty-state h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.empty-state p {
+    color: #8589a8;
+    font-size: 14px;
+}
+
+
+/* =========================
+   8. Footer
+========================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #252844;
+    font-size: 13px;
+}
+
+#A {
+    font-size: 20px;
+    background: linear-gradient(90deg, #8b5cf6, #3996ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+
+/* =========================
+   9. Top 5 Rank Badge
+========================= */
+
+.rank-badge {
+    display: inline-block;
+    background: #91afdd;
+    color: #4a28e1;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   10. Recent Search Buttons
+========================= */
+
+.history-item {
+    background: #f1f2ff;
+    color: #4f46e5;
+    border: 1px solid #e0e2ff;
+    padding: 8px 16px;
+    border-radius: 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.history-item:hover {
+    background: #4f46e5;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   11. Autocomplete Suggestions
+========================= */
+
+#suggestionsContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    margin: 5px auto;
+    gap: 5px;
+}
+
+.suggestion-item {
+    background: white;
+    color: #333;
+    border: 1px solid #e0e2ff;
+    padding: 12px 16px;
+    border-radius: 10px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.suggestion-item:hover {
+    background: #f1f2ff;
+    color: #4f46e5;
+}
+
+
+/* =========================
+   12. Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .main-container {
+        width: 92%;
+    }
+
+    .hero {
+        padding-top: 70px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .search-box {
+        padding: 7px;
+    }
+
+    .search-box button {
+        padding: 13px 16px;
+    }
+
+    .navigation-buttons {
+        gap: 10px;
+    }
+
+    .navigation-buttons button {
+        min-width: 105px;
+        padding: 10px 15px;
+    }
+
+    .results-section {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,157 @@
+# Data Structures
+
+Data Structures are methods of organizing, storing, and managing data in a computer so that it can be accessed and modified efficiently.
+
+They are an essential part of computer science and software development because choosing the right data structure can improve the performance of an application.
+
+## Types of Data Structures
+
+Data structures are generally divided into two main categories: Linear Data Structures and Non-Linear Data Structures.
+
+Linear Data Structures organize elements sequentially, where each element is connected to the previous or next element.
+
+Non-Linear Data Structures organize data in hierarchical or interconnected relationships rather than a simple sequence.
+
+## Arrays
+
+An Array is a linear data structure that stores multiple elements of the same data type in consecutive memory locations.
+
+Each element can be accessed using an index. In most programming languages, array indexing starts from zero.
+
+Arrays provide fast access to elements using their indexes. However, their size is usually fixed after creation in languages such as Java.
+
+Common array operations include insertion, deletion, searching, updating, and traversing.
+
+## Linked Lists
+
+A Linked List is a linear data structure consisting of nodes. Each node contains data and a reference to another node.
+
+Unlike arrays, linked list elements do not need to be stored in consecutive memory locations.
+
+A Singly Linked List contains nodes that point to the next node.
+
+A Doubly Linked List contains references to both the previous and next nodes.
+
+A Circular Linked List connects the last node back to the first node.
+
+Linked lists allow efficient insertion and deletion when the required position is already known, but accessing an element usually requires traversal from the beginning.
+
+## Stacks
+
+A Stack is a linear data structure that follows the Last In, First Out (LIFO) principle.
+
+This means that the last element inserted is the first element removed.
+
+The main stack operations are:
+
+Push: Adds an element to the top of the stack.
+
+Pop: Removes the top element from the stack.
+
+Peek: Returns the top element without removing it.
+
+Stacks are used in function calls, undo operations, expression evaluation, and browser navigation.
+
+## Queues
+
+A Queue is a linear data structure that follows the First In, First Out (FIFO) principle.
+
+The first element inserted is the first element removed.
+
+The main queue operations are:
+
+Enqueue: Adds an element to the rear of the queue.
+
+Dequeue: Removes an element from the front of the queue.
+
+Front: Returns the first element.
+
+Queues are used in task scheduling, printer management, network requests, and processing search requests.
+
+A Priority Queue is a special type of queue where elements are processed according to their priority rather than their insertion order.
+
+## Trees
+
+A Tree is a non-linear data structure that organizes data in a hierarchical structure.
+
+The first node is called the Root. Other nodes are connected through edges.
+
+A node that has no children is called a Leaf.
+
+A Binary Tree is a tree in which each node has at most two children.
+
+A Binary Search Tree (BST) is a binary tree where smaller values are placed in the left subtree and larger values are placed in the right subtree.
+
+Trees are used in file systems, databases, searching algorithms, and hierarchical information systems.
+
+## Hash Tables
+
+A Hash Table is a data structure that stores information using key-value pairs.
+
+A hash function converts a key into an index used to locate the corresponding value.
+
+Hash tables provide efficient insertion, deletion, and searching in average cases.
+
+In Java, HashMap is a common implementation of a hash table.
+
+Hash tables are useful in dictionaries, databases, caching systems, and search engines.
+
+## Searching Algorithms
+
+Searching algorithms are used to find specific elements in a collection of data.
+
+Linear Search checks elements one by one until the required value is found or the collection ends.
+
+Binary Search repeatedly divides a sorted collection into smaller parts to find the target element efficiently.
+
+The choice of searching algorithm depends on the data structure and whether the data is sorted.
+
+## Sorting Algorithms
+
+Sorting algorithms arrange data in a specific order, such as ascending or descending order.
+
+Bubble Sort repeatedly compares neighboring elements and swaps them when they are in the wrong order.
+
+Selection Sort repeatedly selects the smallest element and places it in the correct position.
+
+Insertion Sort builds a sorted section by inserting each new element into its appropriate position.
+
+Merge Sort divides the collection into smaller parts, sorts them, and combines the results.
+
+Quick Sort uses a pivot element to partition the collection into smaller sections.
+
+## Time and Space Complexity
+
+Algorithm analysis helps developers understand how efficiently an algorithm uses computational resources.
+
+Time Complexity describes how the execution time grows as the input size increases.
+
+Space Complexity describes how much additional memory an algorithm requires.
+
+Big O Notation is commonly used to express algorithm complexity.
+
+Examples include O(1), O(log n), O(n), O(n log n), and O(n²).
+
+Understanding complexity helps developers choose efficient algorithms and data structures.
+
+## Data Structures in Search Engines
+
+Search engines use different data structures to organize documents and retrieve information efficiently.
+
+An Inverted Index maps each word to the documents that contain it. This allows the search engine to find relevant documents without checking every document from the beginning.
+
+HashMap can store words and their associated document lists.
+
+ArrayList and LinkedList can store collections of documents or search results.
+
+PriorityQueue can select the highest-ranked search results and return the Top K documents.
+
+Trees can support efficient searching and autocomplete features.
+
+These data structures work together to improve search performance and organize information.
+
+## Conclusion
+
+Data Structures are fundamental to programming and algorithm design. Understanding arrays, linked lists, stacks, queues, trees, hash tables, and searching algorithms helps developers build efficient software applications.
+
+Choosing the correct data structure is especially important in systems that process large amounts of information, such as databases and search engines.
