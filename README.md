@@ -55,16 +55,22 @@ Mini_Search_Engine/
 
 ### Run the web version
 
-From the project root (the folder that contains `SRC/`, `documents/` and `data/`):
+The web page needs the Java server to be running first, so the order matters. The file you run is **`SRC/api/SearchApi.java`**.
+
+1. Open the project root folder (`Mini_Search_Engine`) in VS Code, not one of its subfolders.
+2. Make sure the *Extension Pack for Java* is installed.
+3. Open `SRC/api/SearchApi.java` and click **Run Java**. Use *Run Java*, not *Run Code*.
+4. Wait until the terminal shows `Server is running on port 8080`.
+5. Open `SRC/Web/Index.html` in your browser and start searching.
+
+Keep the server running while you use the page.
+
+**Or from the terminal**, in the project root (the folder that contains `SRC/`, `documents/` and `data/`):
 
 ```bash
 javac -d out -sourcepath . SRC/api/SearchApi.java
 java -cp out SRC.api.SearchApi
 ```
-
-The server starts on port 8080. Then open `SRC/Web/Index.html` in your browser and start searching.
-
-> The server reads `documents/` and `data/` using relative paths, so make sure you run it from the project root.
 
 ### Run the command-line version
 
