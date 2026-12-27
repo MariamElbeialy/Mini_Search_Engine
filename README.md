@@ -109,9 +109,9 @@ All endpoints respond with JSON and are served from `http://localhost:8080`.
 
 | Name | Role |
 | --- | --- |
-| [Mariam Elbeialy] | [e.g. Inverted index and ranking] |
-| [Mariam Hazem] | [e.g. Search history and API] |
-| [Ahmed ez] | [e.g. Web interface and file handling] |
+| Mariam Elbeialy | Inverted index and ranking |
+| Mariam Hazem | Search history and API |
+| Ahmed Ez | Web interface and file handling |
 
 **Supervised by:** Eng. Mena Alagha, Teaching Assistant
 
